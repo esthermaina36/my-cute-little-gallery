@@ -1,0 +1,81 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Gallery | The World Through My Eyes</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+   
+    <header class="header">
+        <div class="logo">
+            <h1>My Gallery</h1>
+            <p>The world through my eyes</p>
+        </div>
+
+       
+        <div class="search-container">
+            <button id="searchBtn" class="search-btn">
+                Search
+            </button>
+
+            <div id="categoryDropdown" class="category-dropdown">
+                <button class="category-option" data-category="flowers">
+                    Flowers
+                </button>
+
+                <button class="category-option" data-category="sunsets">
+                    Sunsets
+                </button>
+
+                <button class="category-option" data-category="nature">
+                    Nature
+                </button>
+
+                <button class="category-option" data-category="waterfalls">
+                    Waterfalls
+                </button>
+            </div>
+        </div>
+    </header>
+
+   
+    <main>
+        <section class="gallery" id="gallery">         
+
+        </section>
+        <div class="pagination" id="pagination">
+    <button id="prevPage">‹ Previous</button>
+    <div id="pageNumbers"></div>
+    <button id="nextPage">Next ›</button>
+</div>
+
+
+
+<div class="lightbox" id="lightbox">
+
+    <button class="close-btn" id="closeBtn">×</button>
+
+    <button class="prev-btn" id="prevBtn">❮</button>
+
+    <div class="lightbox-content">
+        <img src="" alt="" id="lightboxImage">
+        <p id="photoName"></p>
+    </div>
+
+    <button class="next-btn" id="nextBtn">❯</button>
+
+</div>
+
+    </main>
+
+    
+    <script src="script.js"></script>
+
+</body>
+</html>
