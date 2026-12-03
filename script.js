@@ -19,52 +19,52 @@ const photos = [
     {
         name: "Ndomboche",
         category: "Waterfalls",
-        src: "images/Waterfalls/Ndomboche.jpg"
+        src: "Images/Waterfalls/Ndomboche.jpg"
     },
      {
         name: "Chaka",
         category: "Waterfalls",
-        src: "images/Waterfalls/Chaka.jpg"
+        src: "Images/Waterfalls/Chaka.jpg"
     },
      {
         name: "Kagumo",
         category: "Waterfalls",
-        src: "images/Waterfalls/Kagumo.jpg"
+        src: "Images/Waterfalls/Kagumo.jpg"
     },
      {
         name: "Muruguru",
         category: "Waterfalls",
-        src: "images/Waterfalls/Muruguru.jpg"
+        src: "Images/Waterfalls/Muruguru.jpg"
     },
      {
         name: "Njine",
         category: "Waterfalls",
-        src: "images/Waterfalls/Njine.jpg"
+        src: "Images/Waterfalls/Njine.jpg"
     },
      {
         name: "Nyamari",
         category: "Waterfalls",
-        src: "images/Waterfalls/Nyamari.jpg"
+        src: "Images/Waterfalls/Nyamari.jpg"
     },
      {
         name: "Othaya",
         category: "Waterfalls",
-        src: "images/Waterfalls/Othaya.jpeg"
+        src: "Images/Waterfalls/Othaya.jpeg"
     },
      {
         name: "Vickis",
         category: "Waterfalls",
-        src: "images/Waterfalls/Vickis.jpeg"
+        src: "Images/Waterfalls/Vickis.jpeg"
     },
      {
         name: "Wamagana",
         category: "Waterfalls",
-        src: "images/Waterfalls/Wamagana.jpg"
+        src: "Images/Waterfalls/Wamagana.jpg"
     },
      {
         name: "Zaina",
         category: "Waterfalls",
-        src: "images/Waterfalls/Zaina.jpg"
+        src: "Images/Waterfalls/Zaina.jpg"
     },
      {
         name: "Flower",
