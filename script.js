@@ -4,66 +4,66 @@ const photos = [
     {
         name: "Flower 1",
         category: "flowers",
-        src: "images/flowers/flower1.jpg"
+        src: "Images/flowers/flower1.jpg"
     },
     {
         name: "Flower 2",
         category: "flowers",
-        src: "images/flowers/flower2.jpg"
+        src: "Images/flowers/flower2.jpg"
     },
     {
         name: "Itundu",
-        category: "waterfalls",
-        src: "images/Waterfalls/ItunduFall.jpg"
+        category: "Waterfalls",
+        src: "Images/Waterfalls/ItunduFall.jpg"
     },
     {
         name: "Ndomboche",
-        category: "waterfalls",
+        category: "Waterfalls",
         src: "images/Waterfalls/Ndomboche.jpg"
     },
      {
         name: "Chaka",
-        category: "waterfalls",
+        category: "Waterfalls",
         src: "images/Waterfalls/Chaka.jpg"
     },
      {
         name: "Kagumo",
-        category: "waterfalls",
+        category: "Waterfalls",
         src: "images/Waterfalls/Kagumo.jpg"
     },
      {
         name: "Muruguru",
-        category: "waterfalls",
+        category: "Waterfalls",
         src: "images/Waterfalls/Muruguru.jpg"
     },
      {
         name: "Njine",
-        category: "waterfalls",
+        category: "Waterfalls",
         src: "images/Waterfalls/Njine.jpg"
     },
      {
         name: "Nyamari",
-        category: "waterfalls",
+        category: "Waterfalls",
         src: "images/Waterfalls/Nyamari.jpg"
     },
      {
         name: "Othaya",
-        category: "waterfalls",
+        category: "Waterfalls",
         src: "images/Waterfalls/Othaya.jpeg"
     },
      {
         name: "Vickis",
-        category: "waterfalls",
+        category: "Waterfalls",
         src: "images/Waterfalls/Vickis.jpeg"
     },
      {
         name: "Wamagana",
-        category: "waterfalls",
+        category: "Waterfalls",
         src: "images/Waterfalls/Wamagana.jpg"
     },
      {
         name: "Zaina",
-        category: "waterfalls",
+        category: "Waterfalls",
         src: "images/Waterfalls/Zaina.jpg"
     },
      {
