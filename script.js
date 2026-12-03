@@ -14,57 +14,57 @@ const photos = [
     {
         name: "Itundu",
         category: "waterfalls",
-        src: "images/waterfalls/ItunduFall.jpg"
+        src: "images/Waterfalls/ItunduFall.jpg"
     },
     {
         name: "Ndomboche",
         category: "waterfalls",
-        src: "images/waterfalls/Ndomboche.jpg"
+        src: "images/Waterfalls/Ndomboche.jpg"
     },
      {
         name: "Chaka",
         category: "waterfalls",
-        src: "images/waterfalls/Chaka.jpg"
+        src: "images/Waterfalls/Chaka.jpg"
     },
      {
         name: "Kagumo",
         category: "waterfalls",
-        src: "images/waterfalls/Kagumo.jpg"
+        src: "images/Waterfalls/Kagumo.jpg"
     },
      {
         name: "Muruguru",
         category: "waterfalls",
-        src: "images/waterfalls/Muruguru.jpg"
+        src: "images/Waterfalls/Muruguru.jpg"
     },
      {
         name: "Njine",
         category: "waterfalls",
-        src: "images/waterfalls/Njine.jpg"
+        src: "images/Waterfalls/Njine.jpg"
     },
      {
         name: "Nyamari",
         category: "waterfalls",
-        src: "images/waterfalls/Nyamari.jpg"
+        src: "images/Waterfalls/Nyamari.jpg"
     },
      {
         name: "Othaya",
         category: "waterfalls",
-        src: "images/waterfalls/Othaya.jpeg"
+        src: "images/Waterfalls/Othaya.jpeg"
     },
      {
         name: "Vickis",
         category: "waterfalls",
-        src: "images/waterfalls/Vickis.jpeg"
+        src: "images/Waterfalls/Vickis.jpeg"
     },
      {
         name: "Wamagana",
         category: "waterfalls",
-        src: "images/waterfalls/Wamagana.jpg"
+        src: "images/Waterfalls/Wamagana.jpg"
     },
      {
         name: "Zaina",
         category: "waterfalls",
-        src: "images/waterfalls/Zaina.jpg"
+        src: "images/Waterfalls/Zaina.jpg"
     },
      {
         name: "Flower",
@@ -109,7 +109,7 @@ const photos = [
      {
         name: "Sun3",
         category: "Sunsets",
-        src: "Images/sunsets/sun3.jpeg"
+        src: "Images/Sunsets/sun3.jpeg"
     },
      {
         name: "Flower",
