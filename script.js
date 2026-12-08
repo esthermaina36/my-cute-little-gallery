@@ -11,6 +11,66 @@ const photos = [
         category: "flowers",
         src: "Images/flowers/flower2.jpg"
     },
+     {
+        name: "flower100",
+        category: "flowers",
+        src: "Images/flowers/flower100.jpeg"
+    },
+    {
+        name: "flower101",
+        category: "flowers",
+        src: "Images/flowers/flower101.jpeg"
+    },
+    {
+        name: "flower102",
+        category: "flowers",
+        src: "Images/flowers/flower102.jpeg"
+    },
+    {
+        name: "flower103",
+        category: "flowers",
+        src: "Images/flowers/flower103.jpeg"
+    },
+    {
+        name: "flower104",
+        category: "flowers",
+        src: "Images/flowers/flower104.jpeg"
+    },
+    {
+        name: "sun6",
+        category: "sunsets",
+        src: "Images/Sunsets/sun6.jpeg"
+    },
+     {
+        name: "sun5",
+        category: "sunsets",
+        src: "Images/Sunsets/sun5.jpeg"
+    },
+       {
+        name: "sun3",
+        category: "sunsets",
+        src: "Images/Sunsets/sun3.jpeg"
+    },
+    {
+        name: "sun8",
+        category: "sunsets",
+        src: "Images/Sunsets/sun8.jpeg"
+    },
+    {
+        name: "nature5",
+        category: "nature",
+        src: "Images/Nature/nature5.jpeg"
+    },
+    {
+        name: "nature6",
+        category: "nature",
+        src: "Images/Nature/nature6.jpeg"
+    },
+    {
+        name: "nature7",
+        category: "nature",
+        src: "Images/Nature/nature7.jpeg"
+    },
     {
         name: "Itundu",
         category: "Waterfalls",
